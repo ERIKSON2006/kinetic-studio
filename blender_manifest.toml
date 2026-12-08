@@ -1,0 +1,15 @@
+schema_version = "1.0.0"
+id = "erik_kinetic_studio"
+version = "2.0.0"
+name = "Kinetic Studio"
+tagline = "Motion design for objects, text, cameras and music"
+maintainer = "Erik Schwarz"
+type = "add-on"
+blender_version_min = "5.0.0"
+license = ["SPDX:GPL-3.0-or-later"]
+tags = ["Animation", "Camera"]
+website = "https://github.com/ERIKSON2006/kinetic-studio"
+support = "https://github.com/ERIKSON2006/kinetic-studio/issues"
+
+[permissions]
+files = "Read audio files and import or export your own presets"
